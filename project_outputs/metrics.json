@@ -1,0 +1,70 @@
+{
+  "quality": {
+    "pandas_shape": [
+      4090836,
+      20
+    ],
+    "polars_shape": [
+      4090836,
+      20
+    ],
+    "pandas_duplicates": 0,
+    "polars_duplicates": 0,
+    "pandas_missing": {
+      "passenger_count": 955371,
+      "RatecodeID": 955371,
+      "store_and_fwd_flag": 955371,
+      "congestion_surcharge": 955371,
+      "Airport_fee": 955371
+    },
+    "polars_missing": {
+      "passenger_count": 955371,
+      "RatecodeID": 955371,
+      "store_and_fwd_flag": 955371,
+      "congestion_surcharge": 955371,
+      "Airport_fee": 955371
+    },
+    "pandas_total_mean": 30.48514323967033,
+    "polars_total_mean": 30.48514323967033,
+    "clean_rows": 3980145
+  },
+  "t_test": {
+    "short_mean": 12.05616585029014,
+    "long_mean": 30.652554320013724,
+    "t_statistic": -1367.7460408244651,
+    "p_value": 0.0,
+    "interpretation": "p-value < 0.05이므로 두 그룹의 평균 요금 차이는 통계적으로 유의하다."
+  },
+  "model": {
+    "sample_rows": 200000,
+    "accuracy": 0.9318,
+    "f1": 0.9319870356519571,
+    "classification_report": {
+      "0": {
+        "precision": 0.9339532545865795,
+        "recall": 0.929282320580145,
+        "f1-score": 0.9316119328152419,
+        "support": 19995.0
+      },
+      "1": {
+        "precision": 0.9296692365083312,
+        "recall": 0.9343164208947763,
+        "f1-score": 0.9319870356519571,
+        "support": 20005.0
+      },
+      "accuracy": 0.9318,
+      "macro avg": {
+        "precision": 0.9318112455474554,
+        "recall": 0.9317993707374607,
+        "f1-score": 0.9317994842335995,
+        "support": 40000.0
+      },
+      "weighted avg": {
+        "precision": 0.9318107100451954,
+        "recall": 0.9318,
+        "f1-score": 0.9317995311214541,
+        "support": 40000.0
+      }
+    }
+  }
+}
